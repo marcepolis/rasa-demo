@@ -9,7 +9,7 @@ install_requires = [
     'oauth2client~=4.1.2',
     'gspread~=3.0.0',
     'beautifulsoup4~=4.6.3',
-    'requests~=2.21.0',
+    'requests~=2.34.1',
     'geopy~=1.18.1',
     'pandas~=0.24.1',
 ]
